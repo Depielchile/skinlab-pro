@@ -1,0 +1,18 @@
+SKINLAB PRO V2.1 — DASHBOARD EDITORIAL
+
+Actualización visual basada en la referencia aprobada por Carolina.
+
+ARCHIVOS PARA SUBIR A LA RAÍZ DEL REPOSITORIO:
+- index.html (reemplazar el existente)
+- manifest.webmanifest (reemplazar el existente)
+- sw.js (reemplazar el existente)
+- icon-192.png (reemplazar el existente)
+- icon-512.png (reemplazar el existente)
+- hero-skin.jpg (archivo nuevo)
+- quick-1.jpg a quick-4.jpg (archivos nuevos)
+
+IMPORTANTE:
+- No borres el repositorio ni los archivos actuales antes de subir.
+- Los datos locales usan la misma clave de almacenamiento que V2 para conservar registros en el mismo navegador.
+- El almacenamiento sigue siendo local; no introducir datos sensibles ni fotografías reales de clientas.
+- Después de subir, abrir la web y hacer recarga completa. Si persiste el caché, cerrar y volver a abrir Chrome.
